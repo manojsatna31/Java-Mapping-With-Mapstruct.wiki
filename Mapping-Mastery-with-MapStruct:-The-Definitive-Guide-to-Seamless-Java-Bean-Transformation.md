@@ -21,7 +21,7 @@ and examples for all the properties available to configure MapStruct mappers.
 7. [Conclusion](#conclusion)
 
 
-## **Introduction**
+## Introduction
 
 MapStruct is a powerful code generator designed to significantly simplify the implementation of mappings between java
 bean types.It operates based on a convention-over-configuration approach, automatically generating mapping code during
@@ -36,7 +36,7 @@ implementation of that type. Essentially, the @Mapper annotation acts as the cen
 for object mappings within an application.
 
 
-## **Core Functionality of the @Mapper Annotation**
+## Core Functionality of the @Mapper Annotation
 
 To initiate the mapping process with MapStruct, a developer simply needs to annotate a java interface or an abstract
 class with @org.mapstruct.Mapper. For instance, a basic mapper interface for converting between Car and CarDto objects
@@ -1197,7 +1197,7 @@ logic itself.
 
 ---
 
-## **Interaction with Other MapStruct Annotations**
+## Interaction with Other MapStruct Annotations
 
   The properties of the @Mapper annotation significantly influence the behavior of other MapStruct annotations. For
   instance, the unmappedTargetPolicy set at the @Mapper level acts as a default for all mapping methods within that
@@ -1208,7 +1208,7 @@ logic itself.
   where mapper-level settings provide defaults that can be tailored at more granular levels.
 ---
 
-## **Using @Mapper with @MapperConfig**
+## Using @Mapper with @MapperConfig
 
   The @org.mapstruct.MapperConfig annotation serves as a central template for defining shared mapping configurations.
   Theconfig property of the @Mapper annotation allows a mapper to reference a @MapperConfig interface, inheriting its
@@ -1218,7 +1218,7 @@ logic itself.
   enhancing maintainability and consistency.
 ---
 
-## **Advanced Scenarios and Best Practices**
+## Advanced Scenarios and Best Practices
 
 Complex mapping requirements can often be addressed by strategically combining various @Mapper properties. For example,
 in a project utilizing Spring for dependency injection and having immutable target objects built with a builder pattern,
@@ -1236,7 +1236,7 @@ considerations might influence the choice of nullValueCheckStrategy. Additionall
 that can be used for global configuration, which can be overridden by settings at the @Mapper level.
 ---
 
-## **Conclusion**
+## Conclusion
 
 The @Mapper annotation in MapStruct offers a comprehensive suite of properties that provide granular control over
 various aspects of the code generation and mapping behavior. These properties range from basic settings like specifying
