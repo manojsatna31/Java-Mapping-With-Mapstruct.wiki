@@ -73,12 +73,7 @@ by illustrative examples, to facilitate a comprehensive understanding of its cap
 <details id="gp-uses">
 <summary>uses</summary>
 
-This property, of type Class<?>, allows specification of other mapper types that the current mapper will
-utilize. Its default value is an empty array, {}. The primary purpose of uses is to enable the mapping of nested or
-complex types by referencing other mapper interfaces or hand-written classes containing custom mapping logic.
-Consider a scenario where a Car object has a java.util.Date representing its manufacturing date, and the
-corresponding CarDto should represent this date as a String in "yyyy-MM-dd" format. This requires custom conversion
-logic, which can be implemented in a hand-written class like DateMapper:
+This property, of type Class<?>, allows specification of other mapper types that the current mapper will utilize. Its default value is an empty array, {}. The primary purpose of uses is to enable the mapping of nested or complex types by referencing other mapper interfaces or hand-written classes containing custom mapping logic.Consider a scenario where a Car object has a java.util.Date representing its manufacturing date, and the corresponding CarDto should represent this date as a String in "yyyy-MM-dd" format. This requires custom conversion logic, which can be implemented in a hand-written class like DateMapper:
 
 ```java
 public class DateMapper {
@@ -106,12 +101,9 @@ public interface CarMapper {
 }
 ```
 
-In this case, when MapStruct generates the implementation for carToCarDto(), it will detect the need for conversion
-between Date and String and will utilize the asString(Date date) method from the DateMapper class.
+In this case, when MapStruct generates the implementation for carToCarDto(), it will detect the need for conversion between Date and String and will utilize the asString(Date date) method from the DateMapper class.
 
-Another common use case is reusing existing MapStruct-generated mappers. Suppose there's a Person class with a
-corresponding PersonDto and a PersonMapper already defined. If the Car class has a driver property of type Person, and
-CarDto has a driver property of type PersonDto, the PersonMapper can be reused within CarMapper:
+Another common use case is reusing existing MapStruct-generated mappers. Suppose there's a Person class with a corresponding PersonDto and a PersonMapper already defined. If the Car class has a driver property of type Person, and CarDto has a driver property of type PersonDto, the PersonMapper can be reused within CarMapper:
 
 ```java  
 
