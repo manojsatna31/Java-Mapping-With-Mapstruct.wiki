@@ -57,8 +57,7 @@ concentrate on defining the mapping contract through the @Mapper annotation and 
 processor's role in generating the implementation underscores MapStruct's dedication to minimizing boilerplate code.
 
 ---
-My aims is to provide a detailed explanation of all the properties available within the @Mapper annotation, accompanied
-by illustrative examples, to facilitate a comprehensive understanding of its capabilities.
+
 ## Detailed Explanation of `@Mapper` Properties with Examples
 <details>
 <summary><strong>General Properties</strong></summary>
@@ -1197,6 +1196,7 @@ logic itself.
 
 ---
 
+
 ## Interaction with Other MapStruct Annotations
 
   The properties of the @Mapper annotation significantly influence the behavior of other MapStruct annotations. For
@@ -1206,7 +1206,9 @@ logic itself.
   resolves and utilizes other mappers referenced in @org.mapstruct.Mapping annotations through attributes like uses,
   qualifiedBy, or qualifiedByName. These interactions demonstrate the hierarchical nature of MapStruct's configuration,
   where mapper-level settings provide defaults that can be tailored at more granular levels.
+
 ---
+
 
 ## Using @Mapper with @MapperConfig
 
@@ -1216,6 +1218,7 @@ logic itself.
   referenced @MapperConfig. For list properties like uses, the values from both the @Mapper annotation and the
   @MapperConfig are combined. This mechanism promotes the reuse of common configurations across multiple mappers,
   enhancing maintainability and consistency.
+
 ---
 
 ## Advanced Scenarios and Best Practices
@@ -1234,6 +1237,7 @@ based on the dependency injection framework in use. Handling of null values via 
 properties should align with the application's requirements for null safety and default value handling. Performance
 considerations might influence the choice of nullValueCheckStrategy. Additionally, MapStruct provides processor options
 that can be used for global configuration, which can be overridden by settings at the @Mapper level.
+
 ---
 
 ## Conclusion
@@ -1246,4 +1250,5 @@ null value handling. A thorough understanding of these properties is essential f
 capabilities in diverse application contexts and for tailoring the mapping process to meet specific project
 requirements. By utilizing these properties judiciously, developers can create robust, efficient, and maintainable data
 mapping solutions.
+
 ---
